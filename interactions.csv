@@ -1,0 +1,7 @@
+user_id,recipe_id,label
+u1,0,1
+u1,1,0
+u2,1,1
+u2,2,1
+u3,3,0
+u3,4,1

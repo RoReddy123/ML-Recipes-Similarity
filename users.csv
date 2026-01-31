@@ -1,0 +1,4 @@
+user_id,diet_type,fav_cuisine,skill_level,max_time_minutes,servings_preference,spice_tolerance
+u1,vegetarian,american,beginner,30,4,2
+u2,omnivore,italian,intermediate,60,6,5
+u3,vegan,asian,advanced,45,2,7
